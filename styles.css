@@ -57,6 +57,7 @@ body {
 
 img { max-width: 100%; height: auto; display: block; }
 a { color: inherit; }
+a[href^="tel:"] { text-decoration: none; }
 
 /* Subtle film-grain background for warmth */
 body::before {
